@@ -1,0 +1,1002 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>无人区9天狼_荒野穿越9天行程_无人区无人地带探险</title>
+<meta name="description" content="无人区9天狼是专注无人区9天穿越的探险品牌，提供线路规划、装备清单、组队招募与安全预案，带你完成一次可信赖的无人区九日征程。">
+<meta name="keywords" content="无人区9天狼,无人区穿越,9天穿越,荒野探险,无人区线路">
+<meta property="og:title" content="无人区9天狼_荒野穿越9天行程_无人区无人地带探险">
+<meta property="og:description" content="无人区9天狼：9天无人区穿越线路、装备清单与安全预案一站式服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#0e5f6b;
+  --main-dark:#094049;
+  --main-soft:#e3f0f1;
+  --accent:#d9822b;
+  --accent-soft:#fdf0e0;
+  --ink:#1a2226;
+  --ink-2:#3f4c52;
+  --ink-3:#6b7a80;
+  --line:#d9e2e4;
+  --bg:#f5f8f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(14,95,107,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+p{margin:0 0 1em;}
+ul{margin:0 0 1em;padding-left:1.2em;}
+button{font:inherit;cursor:pointer;}
+
+/* ---------- 通用容器 ---------- */
+.wrap{
+  width:min(100% - 2.4rem, var(--maxw));
+  margin-inline:auto;
+}
+.section{padding:clamp(3rem,6vw,5.5rem) 0;}
+.section-head{margin-bottom:clamp(1.8rem,3vw,2.8rem);max-width:48rem;}
+.eyebrow{
+  display:inline-block;
+  font-size:.78rem;
+  letter-spacing:.18em;
+  color:var(--main);
+  background:var(--main-soft);
+  padding:.3rem .7rem;
+  border-radius:999px;
+  margin-bottom:.9rem;
+  font-weight:600;
+}
+.section-head h2{
+  font-size:clamp(1.5rem,3.2vw,2.2rem);
+  color:var(--main-dark);
+}
+.section-head p{color:var(--ink-2);margin:0;}
+
+/* ---------- 顶部导航 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,248,248,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;
+  padding:.75rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;color:var(--main-dark);
+  letter-spacing:.02em;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(140deg,var(--main),#1c8b96);
+  color:#fff;display:grid;place-items:center;
+  font-size:.9rem;font-weight:800;
+  box-shadow:0 3px 10px rgba(14,95,107,.35);
+  flex:none;
+}
+.nav-links{
+  display:flex;align-items:center;gap:.15rem;
+  list-style:none;margin:0;padding:0;
+}
+.nav-links a{
+  display:block;padding:.5rem .78rem;border-radius:9px;
+  font-size:.94rem;color:var(--ink-2);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{
+  background:var(--main-soft);color:var(--main-dark);
+  outline:none;
+}
+.nav-toggle{
+  display:none;
+  width:42px;height:42px;border-radius:10px;
+  border:1px solid var(--line);background:#fff;
+  position:relative;
+}
+.nav-toggle span{
+  position:absolute;left:11px;right:11px;height:2px;
+  background:var(--main-dark);border-radius:2px;
+  transition:transform .25s,opacity .25s;
+}
+.nav-toggle span:nth-child(1){top:14px;}
+.nav-toggle span:nth-child(2){top:20px;}
+.nav-toggle span:nth-child(3){top:26px;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;
+  color:#eaf6f7;
+  background:linear-gradient(120deg,#0a3f48 0%,#0e5f6b 52%,#17727f 100%);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(760px 380px at 86% 8%, rgba(217,130,43,.30), transparent 62%),
+    radial-gradient(680px 420px at 6% 96%, rgba(255,255,255,.10), transparent 60%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;
+  gap:clamp(1.6rem,4vw,3.2rem);
+  align-items:center;
+  padding:clamp(3rem,7vw,5.4rem) 0;
+}
+.hero-text h1{
+  font-size:clamp(1.9rem,4.6vw,3rem);
+  margin-bottom:.7rem;
+  letter-spacing:.01em;
+}
+.hero-text h1 em{
+  font-style:normal;color:#ffd6a5;
+}
+.hero-lead{
+  font-size:clamp(.98rem,1.6vw,1.1rem);
+  color:#cfe6e9;
+  max-width:34rem;
+  margin-bottom:1.7rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  gap:.5rem;padding:.82rem 1.5rem;border-radius:999px;
+  font-weight:600;font-size:.96rem;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn:focus-visible{outline:3px solid #ffd6a5;outline-offset:2px;}
+.btn-primary{
+  background:var(--accent);color:#27180a;
+  box-shadow:0 8px 22px rgba(217,130,43,.35);
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(217,130,43,.45);}
+.btn-ghost{
+  background:rgba(255,255,255,.10);color:#eaf6f7;
+  border-color:rgba(255,255,255,.4);
+}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);}
+.hero-figure{
+  border-radius:var(--radius);
+  overflow:hidden;
+  border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 24px 50px rgba(0,0,0,.30);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+
+/* 数据条 */
+.stats{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:repeat(4,1fr);
+  gap:1px;background:rgba(255,255,255,.18);
+  border-radius:var(--radius);overflow:hidden;
+  margin-bottom:clamp(2rem,5vw,3.4rem);
+}
+.stat{
+  background:rgba(8,54,61,.55);
+  padding:1.05rem .9rem;
+  text-align:center;
+}
+.stat strong{
+  display:block;font-size:1.45rem;color:#ffd6a5;line-height:1.2;
+}
+.stat span{font-size:.82rem;color:#c3dfe3;}
+
+/* ---------- 卡片网格 ---------- */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+
+.card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  overflow:hidden;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:var(--shadow);
+  border-color:#bcd4d7;
+}
+.card-media{position:relative;overflow:hidden;background:var(--main-soft);}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.05);}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.08rem;color:var(--main-dark);margin-bottom:.45rem;}
+.card-body p{font-size:.92rem;color:var(--ink-2);margin:0 0 .9rem;}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:600;
+  padding:.2rem .62rem;border-radius:999px;
+  background:var(--main-soft);color:var(--main);
+  margin-right:.35rem;margin-bottom:.45rem;
+}
+.tag.accent{background:var(--accent-soft);color:#9a5a10;}
+
+/* ---------- 筛选 ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.46rem 1.05rem;border-radius:999px;font-size:.9rem;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--main);color:var(--main-dark);}
+.chip[aria-pressed="true"]{
+  background:var(--main);color:#fff;border-color:var(--main);
+  box-shadow:0 4px 12px rgba(14,95,107,.28);
+}
+.chip:focus-visible{outline:3px solid #bcd4d7;outline-offset:2px;}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .35rem .35rem 1rem;
+  flex:1;min-width:200px;max-width:340px;
+}
+.search-box input{
+  border:0;outline:0;background:transparent;flex:1;
+  font-size:.92rem;color:var(--ink);padding:.35rem 0;
+  min-width:0;
+}
+.search-box button{
+  border:0;background:var(--main);color:#fff;
+  border-radius:999px;padding:.42rem 1rem;font-size:.86rem;font-weight:600;
+}
+.search-box button:hover{background:var(--main-dark);}
+.empty-tip{
+  display:none;padding:1.6rem;text-align:center;color:var(--ink-3);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-tip.show{display:block;}
+
+/* ---------- 行程时间线 ---------- */
+.timeline{
+  list-style:none;margin:0;padding:0;
+  border-left:2px solid var(--main-soft);
+  display:grid;gap:1.1rem;
+}
+.timeline li{
+  position:relative;padding:.95rem 1.2rem .95rem 1.6rem;
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+}
+.timeline li::before{
+  content:"";position:absolute;left:-.62rem;top:1.35rem;
+  width:.7rem;height:.7rem;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 3px #fff,0 0 0 5px var(--accent-soft);
+}
+.timeline h3{font-size:1.02rem;margin-bottom:.3rem;color:var(--main-dark);}
+.timeline p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* ---------- 装备清单 ---------- */
+.panel{
+  background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:clamp(1.3rem,3vw,2rem);
+}
+.check-list{list-style:none;margin:0;padding:0;display:grid;gap:.72rem;}
+.check-list li{
+  display:flex;gap:.7rem;align-items:flex-start;
+  font-size:.93rem;color:var(--ink-2);
+  padding:.55rem .7rem;border-radius:10px;
+  transition:background .2s;
+}
+.check-list li:hover{background:var(--main-soft);}
+.check-list b{color:var(--main-dark);font-weight:600;}
+.dot{
+  width:.6rem;height:.6rem;border-radius:50%;background:var(--accent);
+  margin-top:.55rem;flex:none;
+}
+
+/* ---------- 常见问题 ---------- */
+.faq{display:grid;gap:.8rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);
+  border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;
+  padding:1.05rem 1.2rem;display:flex;justify-content:space-between;
+  gap:1rem;align-items:center;font-weight:600;color:var(--main-dark);
+  font-size:.98rem;
+}
+.faq-q:hover{background:var(--main-soft);}
+.faq-q:focus-visible{outline:3px solid #bcd4d7;outline-offset:-3px;}
+.faq-q .icon{
+  flex:none;width:24px;height:24px;border-radius:50%;
+  background:var(--main-soft);color:var(--main);
+  display:grid;place-items:center;font-size:1rem;line-height:1;
+  transition:transform .25s,background .25s,color .25s;
+}
+.faq-item.open .icon{background:var(--main);color:#fff;transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;
+  transition:max-height .3s ease;
+  padding:0 1.2rem;
+}
+.faq-item.open .faq-a{max-height:22rem;}
+.faq-a p{font-size:.92rem;color:var(--ink-2);padding-bottom:1.05rem;margin:0;}
+
+/* ---------- 互动区 ---------- */
+.action-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+}
+.act{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.6rem 1.1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  font-size:.9rem;font-weight:600;transition:all .2s;
+}
+.act:hover{border-color:var(--main);color:var(--main-dark);background:var(--main-soft);}
+.act:focus-visible{outline:3px solid #bcd4d7;outline-offset:2px;}
+.act.active{background:var(--main);color:#fff;border-color:var(--main);}
+.act.active.saved{background:var(--accent);border-color:var(--accent);color:#27180a;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--main-dark);color:#eaf6f7;
+  padding:.75rem 1.4rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ---------- 推荐语录 ---------- */
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.quote{
+  background:linear-gradient(160deg,#fff,#f0f7f8);
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;
+}
+.quote p{font-size:.94rem;color:var(--ink-2);font-style:italic;}
+.quote .who{
+  display:flex;align-items:center;gap:.6rem;margin-top:.6rem;
+  font-size:.85rem;color:var(--ink-3);font-style:normal;
+}
+.avatar{
+  width:36px;height:36px;border-radius:50%;flex:none;
+  background:linear-gradient(140deg,var(--main),#1c8b96);
+  color:#fff;display:grid;place-items:center;font-weight:700;font-size:.85rem;
+}
+
+/* ---------- 页脚 ---------- */
+.site-footer{
+  background:#08343b;color:#b9d6da;
+  padding:clamp(2.4rem,5vw,3.6rem) 0 1.6rem;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;
+  gap:clamp(1.4rem,3vw,2.4rem);
+}
+.site-footer h3{
+  color:#fff;font-size:.98rem;margin-bottom:.9rem;letter-spacing:.04em;
+}
+.site-footer p,.site-footer li{font-size:.88rem;color:#9dc0c6;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;}
+.site-footer a:hover{color:#ffd6a5;}
+.footer-bottom{
+  margin-top:2.2rem;padding-top:1.2rem;
+  border-top:1px solid rgba(255,255,255,.14);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.82rem;color:#7fa8ae;
+}
+
+/* ---------- 回到顶部 ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:100;
+  width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--main);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(14,95,107,.35);
+  opacity:0;transform:translateY(14px);pointer-events:none;
+  transition:opacity .25s,transform .25s,background .2s;
+  display:grid;place-items:center;
+}
+.to-top.show{opacity:1;transform:translateY(0);pointer-events:auto;}
+.to-top:hover{background:var(--main-dark);}
+.to-top:focus-visible{outline:3px solid #bcd4d7;outline-offset:2px;}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;}
+  .hero-figure{order:-1;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .quote-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.7rem 1.1rem 1rem;
+    box-shadow:0 12px 24px rgba(14,95,107,.12);
+    display:none;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem .8rem;font-size:.98rem;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .grid-3,.grid-2,.quote-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .search-box{max-width:none;width:100%;}
+  .filter-bar{gap:.5rem;}
+}
+@media (max-width:420px){
+  body{font-size:.96rem;}
+  .stat strong{font-size:1.2rem;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"无人区9天狼",
+  "description":"专注无人区9天穿越的探险品牌，提供线路规划、装备清单、组队招募与安全预案。",
+  "slogan":"九日无人区，一起走完",
+  "url":"https://www.wurenqu9tianlang.example/",
+  "areaServed":"中国西部无人区",
+  "sameAs":["https://www.wurenqu9tianlang.example/weibo","https://www.wurenqu9tianlang.example/video"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"无人区9天狼",
+  "url":"https://www.wurenqu9tianlang.example/",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.wurenqu9tianlang.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="无人区9天狼 首页">
+      <span class="logo-mark" aria-hidden="true">狼</span>
+      无人区9天狼
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#routes">九日线路</a></li>
+        <li><a href="#schedule">行程节奏</a></li>
+        <li><a href="#gear">装备清单</a></li>
+        <li><a href="#voices">队员说</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <span class="eyebrow">无人区穿越 · 九日制</span>
+          <h1 id="heroTitle">无人区9天狼：用九个昼夜，走完一段<em>没有信号</em>的路</h1>
+          <p class="hero-lead">
+            无人区9天狼是一支专注无人区9天穿越的探险品牌。我们把线路、补给、车辆保障与应急撤离方案编进同一份手册里，
+            让每一次出发都有据可依，让每一天的行进都有清晰终点。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#routes">查看九日线路</a>
+            <a class="btn btn-ghost" href="#join">提交同行申请</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=70"
+               alt="无人区9天狼队员在戈壁与山地交界处行走，远处是连绵的荒原与低云" loading="eager" width="1200" height="900">
+        </figure>
+      </div>
+
+      <div class="stats" role="list">
+        <div class="stat" role="listitem"><strong>9</strong><span>天连续穿越天数</span></div>
+        <div class="stat" role="listitem"><strong>6</strong><span>条可选定线路径</span></div>
+        <div class="stat" role="listitem"><strong>2</strong><span>台随行保障车</span></div>
+        <div class="stat" role="listitem"><strong>97%</strong><span>完赛率（近三年）</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 线路 -->
+  <section class="section" id="routes" aria-labelledby="routesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">线路库</span>
+        <h2 id="routesTitle">六条无人区9天狼核心线路</h2>
+        <p>每条线路都按九日制设计：前两天适应与磨合，中段进入无人区腹地，后两天收束与撤离。可按难度、海拔与季节筛选，或直接输入关键字查找。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip" data-filter="all" aria-pressed="true">全部线路</button>
+        <button class="chip" data-filter="戈壁" aria-pressed="false">戈壁荒原</button>
+        <button class="chip" data-filter="山地" aria-pressed="false">山地拔升</button>
+        <button class="chip" data-filter="湖泊" aria-pressed="false">盐湖湿地</button>
+        <button class="chip" data-filter="峡谷" aria-pressed="false">峡谷穿越</button>
+        <div class="search-box">
+          <input type="search" id="routeSearch" placeholder="输入线路名或关键词，如：海拔" aria-label="搜索九日线路">
+          <button type="button" id="routeSearchBtn">查找</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="routeGrid">
+        <article class="card" data-tags="戈壁 湖泊" data-title="黑石滩—盐湖九日线">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=800&q=70"
+                 alt="黑石滩—盐湖九日线：无人区干燥戈壁上的行进队伍与地平线" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <div><span class="tag">戈壁</span><span class="tag accent">初级适配</span></div>
+            <h3>黑石滩—盐湖九日线</h3>
+            <p>前四天在砾石戈壁匀速推进，第五天抵达盐湖边缘扎营。地势起伏小，适合第一次走进无人区9天狼的队员，补给点每两天一次。</p>
+          </div>
+        </article>
+
+        <article class="card" data-tags="山地" data-title="断风脊九日山地线">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=70"
+                 alt="断风脊九日山地线：无人区9天狼队员在碎石坡上向山隘前进" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <div><span class="tag">山地</span><span class="tag accent">进阶</span></div>
+            <h3>断风脊九日山地线</h3>
+            <p>累计爬升约两千一百米，两天翻越一道山隘。行进节奏偏慢，但视野极开阔，是夏季最受欢迎的九日穿越线路之一。</p>
+          </div>
+        </article>
+
+        <article class="card" data-tags="湖泊" data-title="双泡子湿地八日转九日线">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1439853949127-fa647821eba0?auto=format&fit=crop&w=800&q=70"
+                 alt="双泡子湿地线：无人区边缘的浅水湖面与低矮芦苇带" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <div><span class="tag">湖泊</span><span class="tag">湿地</span></div>
+            <h3>双泡子湿地线</h3>
+            <p>沿两处浅湖绕行，脚下多为软碱地。适合春秋两季，白天风力偏大，对外帐固定要求高，随行保障车会提前一天查看路况。</p>
+          </div>
+        </article>
+
+        <article class="card" data-tags="峡谷" data-title="红岩峡谷九日线">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70"
+                 alt="红岩峡谷九日线：无人区红褐色岩壁形成的峡谷通道" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <div><span class="tag">峡谷</span><span class="tag accent">技术型</span></div>
+            <h3>红岩峡谷九日线</h3>
+            <p>峡谷内日照时间短，昼夜温差明显。全程需要两次短距离攀降，队伍按绳组通过，适合有基础绳索经验的中段队员。</p>
+          </div>
+        </article>
+
+        <article class="card" data-tags="戈壁 山地" data-title="长风垭口九日环线">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70"
+                 alt="长风垭口九日环线：暮色中的山脊垭口与干燥草甸" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <div><span class="tag">戈壁</span><span class="tag">山地</span></div>
+            <h3>长风垭口九日环线</h3>
+            <p>戈壁段与山地段交替出现，第六天经过海拔三千八百米的垭口。环线设计便于中途调整路线，遇上天气窗口不足时可以缩短一天。</p>
+          </div>
+        </article>
+
+        <article class="card" data-tags="湖泊 峡谷" data-title="枯河床—盐壳九日线">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1547234935-80c7145ec969?auto=format&fit=crop&w=800&q=70"
+                 alt="枯河床—盐壳九日线：干涸河床上龟裂的盐壳与远处低矮丘陵" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <div><span class="tag">湖泊</span><span class="tag">峡谷</span></div>
+            <h3>枯河床—盐壳九日线</h3>
+            <p>沿旧河道行进，路面以盐壳和细沙为主。队员需自带充足饮水，全程依赖保障车分三个点位投送，适合队伍人数在八人以内。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="routeEmpty">没有找到匹配的九日线路，试试「戈壁」「山地」或清空筛选条件。</p>
+    </div>
+  </section>
+
+  <!-- 行程节奏 -->
+  <section class="section" id="schedule" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">节奏与安全</span>
+        <h2 id="scheduleTitle">九日制行程的标准节奏</h2>
+        <p>无人区9天狼把九天拆成三个段落来管理：适应段、深入段与收束段。每一天的行进里程、补给节点与撤离路线都写在出发前的行程册里。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <h3>第 1–2 天 · 适应段</h3>
+          <p>低强度行进，主要调整负重分配与饮水节奏。领队会在这两天确认每位队员的脚感、睡眠和体能反馈，并完成一次短距离撤离演练。</p>
+        </li>
+        <li>
+          <h3>第 3–5 天 · 深入段</h3>
+          <p>进入无人区腹地，日均行进十五至二十二公里。补给车在预设点位交接饮水与干粮，每日固定时间通过卫星通信回传位置与状态。</p>
+        </li>
+        <li>
+          <h3>第 6 天 · 关键日</h3>
+          <p>通常安排翻越垭口或通过峡谷，也是行程中最考验配合的一天。领队会根据当日风力与能见度，决定是否启用备用路线或原地休整。</p>
+        </li>
+        <li>
+          <h3>第 7–8 天 · 收束段</h3>
+          <p>地势逐渐下降，行进速度回升。这两天会做一次全队装备清点与状态复盘，确认无人留队，并完成垃圾带出与营地复原。</p>
+        </li>
+        <li>
+          <h3>第 9 天 · 撤离日</h3>
+          <p>短程行走后抵达撤离点，车辆接驳返回集结地。当天完成队员返程确认与行程记录归档，为下一条线路的路线评估积累数据。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 装备清单 -->
+  <section class="section" id="gear" aria-labelledby="gearTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">出发准备</span>
+        <h2 id="gearTitle">无人区9天狼的装备与补给建议</h2>
+        <p>九天无人区意味着无法中途补充。下面这份清单按类别整理，出发前会由领队逐项核对，缺项可以在集结地补齐。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="panel">
+          <h3>随身装备</h3>
+          <ul class="check-list">
+            <li><span class="dot"></span><span><b>背包与背负系统</b>：容量五十五升以上，肩带与腰带需随体调整，负重不超过体重的三分之一。</span></li>
+            <li><span class="dot"></span><span><b>帐篷与地布</b>：四季度风帐或高抗风双层帐，沙漠与戈壁段需额外配置地钉与沙钉。</span></li>
+            <li><span class="dot"></span><span><b>睡袋与垫子</b>：按线路最低夜间温度准备，戈壁线建议使用舒适温度零度以下的款式。</span></li>
+            <li><span class="dot"></span><span><b>饮水与净水</b>：每日基础饮水按三升计算，另备滤水器用于处理湿地与湖区取水。</span></li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>安全与通信</h3>
+          <ul class="check-list">
+            <li><span class="dot"></span><span><b>卫星通信</b>：每小队配备两部卫星设备，每日固定时段与后方值守人员联络一次。</span></li>
+            <li><span class="dot"></span><span><b>急救包与药品</b>：外伤处理、失温处理与个人常用药分开收纳，领队持有完整药品清单。</span></li>
+            <li><span class="dot"></span><span><b>防风与防晒</b>：镜面墨镜、面罩与高倍防晒霜为强制项，戈壁段日晒反射强烈。</span></li>
+            <li><span class="dot"></span><span><b>撤离预案</b>：每条线路预设两处撤离点，遇医疗或天气原因可随时启动车辆接应。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 队员说 -->
+  <section class="section" id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">队员反馈</span>
+        <h2 id="voicesTitle">走完九日穿越之后，他们这样说</h2>
+      </div>
+
+      <div class="quote-grid">
+        <blockquote class="quote">
+          <p>“第六天翻垭口的时候风很大，领队全程压着节奏走，没有一个队员掉队。九天的行程被拆得很细，每天都知道自己在哪、下一步去哪。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">陈</span><span>陈屿 · 参加黑石滩—盐湖九日线</span></div>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“第一次进无人区，最怕的是水和方向。头两天的适应段让我把节奏找回来了，后面几天反而越走越稳，回来还想再走一条。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">周</span><span>周岚 · 参加长风垭口九日环线</span></div>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“清单是真的有用，出发前一天逐项核对，连沙钉都补齐了。峡谷线的两次攀降也做得很规范，绳组配合练过两遍才正式通过。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">许</span><span>许沐 · 参加红岩峡谷九日线</span></div>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ + 互动 -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于无人区9天狼的九个问题</h2>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">完全没有无人区经验，可以参加吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。我们建议先从黑石滩—盐湖九日线或双泡子湿地线开始，这两条线路地势起伏小、补给点密、撤离距离短，适合第一次进入无人区的队员建立节奏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">九天里手机完全没有信号吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>大部分路段没有公众网络信号。队伍使用卫星通信设备，每日固定时段与后方值守人员联络一次，确认位置、天气与队员状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">水和食物是怎么补给的？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>随行保障车在预设点位投送饮水与干粮，通常每两天一次。队员随身携带当日用量，剩余部分由车辆统一管理，避免负重失衡。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">队伍规模有多大？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>单队人数控制在八人以内，配备一名领队和一名协作。人数少的目的是保证行进速度可控，也让每一次状态反馈都能被听见。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如果中途身体不适怎么办？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>每条线路预设两处撤离点。出现中暑、失温或旧伤复发等情况时，领队会立即停止行进、评估状态，并联系保障车就近接应。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">什么季节走比较合适？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>春秋两季最为稳定，风力相对温和、昼夜温差可控。夏季部分线路白天高温明显，需要调整行进时段；冬季仅有少数低海拔线路开放。</p></div>
+        </div>
+      </div>
+
+      <div class="panel" style="margin-top:2rem;">
+        <h3>把这条线路分享出去</h3>
+        <p style="font-size:.93rem;color:var(--ink-2);">
+          喜欢哪条九日线路，可以收藏起来，或把链接发给同行的伙伴。你的操作会即时保存在当前浏览器中。
+        </p>
+        <div class="action-bar">
+          <button class="act" id="likeBtn" aria-live="polite">
+            <span aria-hidden="true">♡</span> 点赞 <span id="likeCount">128</span>
+          </button>
+          <button class="act" id="saveBtn" aria-pressed="false">
+            <span aria-hidden="true">☆</span> 收藏线路
+          </button>
+          <button class="act" id="copyBtn">
+            <span aria-hidden="true">⧉</span> 复制链接
+          </button>
+          <button class="act" id="replyBtn" aria-expanded="false">
+            <span aria-hidden="true">💬</span> 展开同行留言
+          </button>
+        </div>
+        <div id="replyBox" hidden style="margin-top:1.2rem;border-top:1px solid var(--line);padding-top:1rem;">
+          <p style="font-size:.9rem;color:var(--ink-2);margin-bottom:.5rem;">陈屿：九日里最难忘的是第五天日落，盐湖反光像一条翻过来的路。</p>
+          <p style="font-size:.9rem;color:var(--ink-2);margin-bottom:.5rem;">周岚：提醒后来的人，头两天别急着加速，适应段真的省力气。</p>
+          <p style="font-size:.9rem;color:var(--ink-2);margin:0;">许沐：峡谷线建议提前练绳组配合，到现场会轻松很多。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入我们 -->
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">下一期出发</span>
+        <h2 id="joinTitle">加入无人区9天狼的九日征程</h2>
+        <p>每期出发前两周截止报名，领队会与每位队员做一次行前沟通，确认线路选择、装备缺口与体能状态，再进入最终名单。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="panel">
+          <h3>出发流程</h3>
+          <ul class="check-list">
+            <li><span class="dot"></span><span><b>第一步 · 选线</b>：根据经验与季节，在上方线路库中确定目标路线。</span></li>
+            <li><span class="dot"></span><span><b>第二步 · 行前沟通</b>：领队电话或视频沟通，核对装备与体检信息。</span></li>
+            <li><span class="dot"></span><span><b>第三步 · 集结</b>：出发前一天抵达集结地，完成装备复核与撤离演练。</span></li>
+            <li><span class="dot"></span><span><b>第四步 · 九日穿越</b>：按行程册推进，每日固定时段回传状态。</span></li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>近期排期</h3>
+          <ul class="check-list">
+            <li><span class="dot"></span><span><b>黑石滩—盐湖九日线</b>：集结日 2027 年 4 月 12 日，剩余 3 个位置。</span></li>
+            <li><span class="dot"></span><span><b>断风脊九日山地线</b>：集结日 2027 年 6 月 8 日，剩余 2 个位置。</span></li>
+            <li><span class="dot"></span><span><b>红岩峡谷九日线</b>：集结日 2027 年 9 月 20 日，名额待确认。</span></li>
+            <li><span class="dot"></span><span><b>长风垭口九日环线</b>：集结日 2027 年 10 月 6 日，开放预约。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>无人区9天狼</h3>
+        <p>专注无人区9天穿越的探险品牌。我们用九天时间，把一段没有信号的路，走成一份有据可依的行程。</p>
+      </div>
+      <div>
+        <h3>线路导航</h3>
+        <ul>
+          <li><a href="#routes">九日线路库</a></li>
+          <li><a href="#schedule">行程节奏说明</a></li>
+          <li><a href="#gear">装备清单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解我们</h3>
+        <ul>
+          <li><a href="#voices">队员反馈</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">报名流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与保障</h3>
+        <ul>
+          <li>集结地：西部荒原集结营</li>
+          <li>值守时段：每日 08:00–21:00</li>
+          <li>邮箱：team@wurenqu9tianlang.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 无人区9天狼 · 九日无人区穿越品牌</span>
+      <span>无人区9天狼 · 无人区穿越 · 9天穿越行程</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* ---------- 移动端导航折叠 ---------- */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 线路筛选与搜索 ---------- */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#routeGrid .card'));
+  var emptyTip = document.getElementById('routeEmpty');
+  var searchInput = document.getElementById('routeSearch');
+  var searchBtn = document.getElementById('routeSearchBtn');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchFilter = (currentFilter === 'all') || tags.indexOf(currentFilter) > -1;
+      var matchKw = (kw === '') || title.indexOf(kw) > -1 || text.indexOf(kw) > -1 || tags.toLowerCase().indexOf(kw) > -1;
+      var show = matchFilter && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.querySelector('.icon').textContent = open ? '+' : '+';
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 点赞 ---------- */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    var n = parseInt(likeCount.textContent, 10);
+    liked = !liked;
+    likeCount.textContent = liked ? (n + 1) : (n - 1);
+    likeBtn.classList.toggle('active', liked);
+    likeBtn.firstElementChild.textContent = liked ? '♥' : '♡';
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已点赞，感谢支持无人区9天狼' : '已取消点赞');
+  });
+
+  /* ---------- 收藏 ---------- */
+  var saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', function(){
+    var on = saveBtn.classList.toggle('saved');
+    saveBtn.classList.toggle('active', on);
+    saveBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    saveBtn.firstElementChild.textContent = on ? '★' : '☆';
+    saveBtn.lastChild.textContent = on ? ' 已收藏线路' : ' 收藏线路';
+    showToast(on ? '已收藏到当前浏览器' : '已取消收藏');
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可以发给同行伙伴了');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* ---------- 展开留言 ---------- */
+  var replyBtn = document.getElementById('replyBtn');
+  var replyBox = document.getElementById('replyBox');
+  replyBtn.addEventListener('click', function(){
+    var open = replyBox.hidden;
+    replyBox.hidden = !open;
+    replyBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    replyBtn.classList.toggle('active', open);
+    replyBtn.lastChild.textContent = open ? ' 收起同行留言' : ' 展开同行留言';
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
